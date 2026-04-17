@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadUser()">
+
+<h2>User Dashboard</h2>
+<p>Email: <span id="userEmail"></span></p>
+
+<button onclick="logout()">Logout</button>
+
+<div class="cards">
+  <div class="card blue">Total Clothes <br><span id="totalCloths">0</span></div>
+  <div class="card green">Paid ₹<span id="paid">0</span></div>
+  <div class="card red">Unpaid ₹<span id="unpaidUser">0</span></div>
+</div>
+
+<table>
+<tr>
+<th>Date</th><th>Type</th><th>Qty</th><th>Total</th><th>Status</th><th>Payment</th>
+</tr>
+<tbody id="userTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initAdmin()">
+
+<h1>Admin Dashboard</h1>
+<button onclick="logout()">Logout</button>
+
+<div class="cards">
+  <div class="card blue">Today <br><span id="todayReq">0</span></div>
+  <div class="card purple">Total <br><span id="totalReq">0</span></div>
+  <div class="card orange">Processing <br><span id="processing">0</span></div>
+  <div class="card green">Delivered <br><span id="delivered">0</span></div>
+</div>
+
+<div class="cards">
+  <div class="card red">Unpaid ₹<span id="unpaid">0</span></div>
+  <div class="card blue">Cash ₹<span id="cash">0</span></div>
+  <div class="card green">Online ₹<span id="online">0</span></div>
+</div>
+
+<h3>Create Order</h3>
+<input id="name" placeholder="Name">
+<input id="phone" placeholder="Email">
+<select id="type">
+  <option>Top Wear</option>
+  <option>Bottom Wear</option>
+  <option>Woolen</option>
+</select>
+<input id="qty" type="number" placeholder="Cloths">
+<select id="payment">
+  <option>Cash</option>
+  <option>Online</option>
+  <option>Unpaid</option>
+</select>
+
+<button onclick="addOrder()">Add</button>
+
+<h3>Orders</h3>
+<table>
+<tr>
+<th>Date</th><th>Name</th><th>Qty</th><th>Total</th><th>Status</th><th>Payment</th>
+</tr>
+<tbody id="table"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
