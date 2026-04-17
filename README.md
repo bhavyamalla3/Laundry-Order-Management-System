@@ -107,4 +107,15 @@ It allows:
 ## 🎥 Demo
 
 - Run locally using Live Server
+- https://bhavyamalla3.github.io/Laundry-Order-Management-System/
 - Screenshots can be added here
+- LOGIN PAGE
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1670bd74-d877-4e03-92d0-a6041ddcc8d4" />
+ADMIN VIEW 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3c353d3c-5794-4356-8a63-9693b5d4d1ae" />
+USER VIEW
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/21f0fe76-7f94-45cd-ad5d-138824cc5698" />
+
+
+
+
